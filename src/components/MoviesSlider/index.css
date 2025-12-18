@@ -1,0 +1,14 @@
+.slick-slider {
+  margin: 0 40px;
+  padding-left: 10px;
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 1;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 28px;
+}
